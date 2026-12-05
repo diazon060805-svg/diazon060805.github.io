@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Francis</title>
+<meta name="description" content="Portfolio of Francis: web, app and game development, plus support and e-commerce skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="projects">
+<header class="site-header"><nav class="nav container" aria-label="Main">
+<a class="logo" href="index.html">Francis<span>.dev</span></a>
+<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+<ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="skills.html">Skills</a></li><li><a href="about.html">About Me</a></li><li><a href="projects.html" class="active" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+<a class="btn btn-primary nav-cta" href="contact.html">Hire Me</a></nav></header>
+<main>
+<section class="section page-top"><div class="container"><h1>Projects</h1>
+<p class="note">These are example projects, clearly labeled. Replace them with your real work (see README.txt).</p>
+<div class="chips" role="group" aria-label="Filter projects"><button class="chip active" data-filter="All Projects">All Projects</button><button class="chip" data-filter="E-Commerce">E-Commerce</button><button class="chip" data-filter="Customer Support">Customer Support</button><button class="chip" data-filter="Web Development">Web Development</button><button class="chip" data-filter="Graphic Design">Graphic Design</button><button class="chip" data-filter="Other Projects">Other Projects</button></div>
+<div class="grid g2" id="project-grid"><article class="card project reveal" data-category="E-Commerce">
+<!-- ====================================== -->
+<!-- PROJECT 1 THUMBNAIL: INSERT YOUR PHOTO HERE -->
+<!-- Replace "images/project-1.jpg" with your actual image filename -->
+<!-- ====================================== -->
+<div class="ph thumb" data-label="Project 1"><img src="images/project-1.jpg" alt="Project 1 screenshot" onerror="this.remove()"></div>
+<p class="tag">E-Commerce (example)</p><h3>Online Shop Page</h3><p>A product page layout built for clear buying decisions.</p><p class="tools">HTML, CSS, JavaScript <!-- EDIT: tools --></p>
+<button class="btn btn-ghost open-modal" data-project="shop" data-img="1">View Project</button></article>
+<article class="card project reveal" data-category="Web Development">
+<!-- ====================================== -->
+<!-- PROJECT 2 THUMBNAIL: INSERT YOUR PHOTO HERE -->
+<!-- Replace "images/project-2.jpg" with your actual image filename -->
+<!-- ====================================== -->
+<div class="ph thumb" data-label="Project 2"><img src="images/project-2.jpg" alt="Project 2 screenshot" onerror="this.remove()"></div>
+<p class="tag">Web Development (example)</p><h3>Browser Game</h3><p>A playable game built with vanilla JavaScript.</p><p class="tools">HTML, CSS, JavaScript <!-- EDIT: tools --></p>
+<button class="btn btn-ghost open-modal" data-project="game" data-img="2">View Project</button></article>
+<article class="card project reveal" data-category="Customer Support">
+<!-- ====================================== -->
+<!-- PROJECT 3 THUMBNAIL: INSERT YOUR PHOTO HERE -->
+<!-- Replace "images/project-3.jpg" with your actual image filename -->
+<!-- ====================================== -->
+<div class="ph thumb" data-label="Project 3"><img src="images/project-3.jpg" alt="Project 3 screenshot" onerror="this.remove()"></div>
+<p class="tag">Customer Support (example)</p><h3>Support Reply Kit</h3><p>Reusable templates for faster, kinder replies.</p><p class="tools">HTML, CSS, JavaScript <!-- EDIT: tools --></p>
+<button class="btn btn-ghost open-modal" data-project="support" data-img="3">View Project</button></article>
+<article class="card project reveal" data-category="Graphic Design">
+<!-- ====================================== -->
+<!-- PROJECT 4 THUMBNAIL: INSERT YOUR PHOTO HERE -->
+<!-- Replace "images/project-4.jpg" with your actual image filename -->
+<!-- ====================================== -->
+<div class="ph thumb" data-label="Project 4"><img src="images/project-4.jpg" alt="Project 4 screenshot" onerror="this.remove()"></div>
+<p class="tag">Graphic Design (example)</p><h3>Brand Poster Set</h3><p>Poster layouts for a small student event.</p><p class="tools">HTML, CSS, JavaScript <!-- EDIT: tools --></p>
+<button class="btn btn-ghost open-modal" data-project="brand" data-img="4">View Project</button></article>
+</div><p id="empty" class="note" hidden>No projects in this category yet. Add one in projects.html.</p></div></section>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden><div class="modal-box">
+<button class="modal-close" aria-label="Close">&times;</button>
+<h2 id="m-title"></h2><p id="m-over"></p>
+<!-- ====================================== -->
+<!-- PROJECT GALLERY IMAGES: INSERT YOUR PHOTOS HERE -->
+<!-- JS loads images/project-N-1.jpg, project-N-2.jpg (N = project number). Add them to the images folder. -->
+<!-- ====================================== -->
+<div class="gallery" id="m-gallery"></div>
+<dl><dt>Objectives</dt><dd id="m-obj"></dd><dt>My role</dt><dd id="m-role"></dd><dt>Tools</dt><dd id="m-tools"></dd><dt>Challenges and solutions</dt><dd id="m-chal"></dd><dt>Final output</dt><dd id="m-out"></dd></dl>
+<a class="btn btn-primary" href="contact.html">Hire Me for something similar</a></div></div>
+</main>
+<footer class="site-footer"><div class="container foot">
+<p>&copy; <span id="year">2026</span> Francis. <!-- EDIT: your name --></p>
+<p><a href="mailto:your.email@example.com">your.email@example.com</a> <!-- EDIT: email --></p>
+<p><a href="#">LinkedIn</a> &nbsp; <a href="#">GitHub</a> &nbsp; <a href="#">Facebook</a> <!-- EDIT: social URLs --></p></div></footer>
+<button id="back-to-top" aria-label="Back to top">&#8593;</button>
+<script src="js/script.js" defer></script>
+</body></html>
